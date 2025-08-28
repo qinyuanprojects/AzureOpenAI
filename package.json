@@ -1,0 +1,23 @@
+{
+  "name": "doc-summarizer",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "SummarizeDocument/index.mjs",
+  "scripts": {
+    "start": "func start",
+    "test": "echo \"No tests yet...\""
+  },
+  "dependencies": {
+    "@azure/functions": "^4.0.0",
+    "@azure/identity": "^4.11.1",
+    "@azure/openai": "^2.0.0",
+    "openai": "^5.13.1"
+  },
+  "devDependencies": {
+    "azure-functions-core-tools": "^4.x"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
